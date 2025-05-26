@@ -16,13 +16,9 @@ options:
   -t , --threads   number of parallel threads to use for counting [default: 1]
 ```
 
-## Examplary output:
-
-### Plots
+**Examplary output:**
 
 ![Example plot](https://github.com/SimonHegele/SSfSBT/blob/main/figures/ssfsbt.lengths.png)
-
-### Dataframe
 
 ```
             File  # Sequences     # Bases  Min len  Mean len  Max len  Std
