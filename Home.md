@@ -1,4 +1,4 @@
-# Simple Scripts for Simple Bioinformatics Tasks
+# Small Scripts for Small Bioinformatics Tasks
 
 A collection of python scripts
 
