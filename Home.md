@@ -1,8 +1,8 @@
-Welcome to the SSfSBT wiki!
+# Simple Scripts for Simple Bioinformatics Tasks
 
-A collection of simple python scripts for simple bioinformatics tasks.
+A collection of python scripts
 
-1 Installation
+## 1 Installation
 
 ```
 conda create -n ssfsbt # (optional but recommended)
@@ -15,18 +15,18 @@ pip install .
 
 Will make scripts available as command-line-tools
 
-2 Command-line-Tools
+## 2 Command-line-Tools
 
 SSfSBT provides a variety of scripts available as command-line-tools.<br>
 Each is descried in detail on the respective page of this wiki.
 
-  2.1 fa2fq
-  2.2 sample
-  2.3 lengths
-  2.4 kallisto2nanosim
-  2.5 busco_merge
-
-3 File services
+1. fa2fq
+2. sample
+3. lengths
+4. kallisto2nanosim
+5. busco_merge
+ 
+## 3 File services
 
 SSfSBT provides a variety of file services that can read from and write to various files used in bioinformatics.
 They are located in the file_services folder. Each file service is a class providing class methods.<br> 
