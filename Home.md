@@ -21,10 +21,10 @@ SSfSBT provides a variety of scripts available as command-line-tools.<br>
 Each is descried in detail on the respective page of this wiki.
 
 1. [fa2fq](https://github.com/SimonHegele/SSfSBT/wiki/fa2fq)
-2. sample
-3. lengths
-4. kallisto2nanosim
-5. busco_merge
+2. [sample](https://github.com/SimonHegele/SSfSBT/wiki/sample)
+3. [lengths](https://github.com/SimonHegele/SSfSBT/wiki/lengths)
+4. [kallisto2nanosim](https://github.com/SimonHegele/SSfSBT/wiki/kallisto2nanosim)
+5. [busco_merge](https://github.com/SimonHegele/SSfSBT/wiki/busco_merge)
  
 ## 3 File services
 
