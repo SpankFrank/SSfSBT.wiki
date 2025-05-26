@@ -20,7 +20,7 @@ Will make scripts available as command-line-tools
 SSfSBT provides a variety of scripts available as command-line-tools.<br>
 Each is descried in detail on the respective page of this wiki.
 
-1. fa2fq
+1. [fa2fq](https://github.com/SimonHegele/SSfSBT/wiki/fa2fq)
 2. sample
 3. lengths
 4. kallisto2nanosim
