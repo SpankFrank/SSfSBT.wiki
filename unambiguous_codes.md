@@ -8,7 +8,7 @@ The total number of replacements as well as the number of replacements per ambig
 Additionally, a "uncertainty" is reported which is calculated as:<br>
 
 $$
-u = \frac{\Sigma_{ambiguous code} \frac{# ambiguous code}{}}{# total bases}
+u = \frac{\Sigma_{ambiguous code} \frac{ambiguous code}{}}{total bases}
 $$
 
 ```
