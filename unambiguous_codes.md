@@ -30,3 +30,25 @@ options:
   -t THREADS, --threads THREADS
                         Number of parallel threads [default: 1]
 ```
+
+**Exemplary report (stdout)**
+
+```
+    Ambiguity code         Bases  Replaced
+0               R        [A, G]      6977
+1               Y        [C, T]      6323
+2               S        [G, C]      2798
+3               W        [A, T]      3806
+4               K        [G, T]      7836
+5               M        [A, C]      6576
+6               B     [C, G, T]       626
+7               D     [A, G, T]       533
+8               H     [A, C, T]       496
+9               V     [A, C, G]       749
+10              N  [A, C, G, T]         0
+11            All  [A, C, G, T]     36720
+
+# Sequences: 1000000
+# Bases:     1439072372
+Uncertainty: 0.0000130366
+```
