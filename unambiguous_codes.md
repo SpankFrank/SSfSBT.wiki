@@ -8,7 +8,7 @@ The total number of replacements as well as the number of replacements per ambig
 Additionally, a "uncertainty" is reported which is calculated as:<br>
 
 $$
-u = \frac{\Sigma_{\text{ambiguous code}} \frac{\text{Appearances of the ambiguous code in all sequences}}{\text{Number of possible bases represented by the ambiguous code}}}{\text{total number of bases in all sequences}}
+u = \frac{\Sigma_{ac} ap(ac)*(1-\frac{1}{pb(ac)})}{total bases}
 $$
 
 ```
