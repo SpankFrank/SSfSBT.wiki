@@ -26,6 +26,7 @@ Each is described in detail on the respective page of this wiki.
 4. [kallisto2nanosim](https://github.com/SimonHegele/SSfSBT/wiki/kallisto2nanosim)
 5. [busco_merge](https://github.com/SimonHegele/SSfSBT/wiki/busco_merge)
 6. [unambiguous_codes](https://github.com/SimonHegele/SSfSBT/wiki/unambiguous_codes)
+7. [rnaQUASTcompare](https://github.com/SimonHegele/SSfSBT/wiki/rnaQUASTcompare)
  
 ## 3 File services
 
@@ -34,18 +35,14 @@ They are located in the file_services folder. Each file service is a class provi
 Their read()-methods are generators, yielding dictionaries.<br>
 Their write()-methods accept iterables of dictionaries.
 
-The folder file_services contains usefull file services that can read from and write to various files used in bioinformatics.<br>
-Their read()-methods are generators, yielding dictionaries.<br>
-Their write()-methods accept iterables of dictionaries.
-
-| File type    | Can read     | Can write    | Additional info |
-|--------------|--------------|--------------|-----------------|
-| FASTA        | ✅ | ✅ | Sequences
-| FASTQ | ✅ | ✅ | Sequences
-| PAF | ✅ | ✅ | Pairwise sequence alignments from [Minimap2](https://github.com/lh3/minimap2)
-| SAM | ✅ | ✅ | Pairwise sequence alignments from basically any other alignment tool
-| BCALM (FASTA) | ✅ | ❌ | De Bruijn Graph from BCALM
-| FASTG (FASTA) | ✅ | ❌ | De Bruijn Graph from SPAdes
+| File type     | Can read | Can write | Additional info |
+|---------------|----------|-----------|-----------------|
+| FASTA         | ✅       | ✅       | Sequences
+| FASTQ         | ✅       | ✅       | Sequences
+| PAF           | ✅       | ✅       | Pairwise sequence alignments from [Minimap2](https://github.com/lh3/minimap2)
+| SAM           | ✅       | ✅       | Pairwise sequence alignments from basically any other alignment tool
+| BCALM (FASTA) | ✅       | ❌       | De Bruijn Graph from BCALM
+| FASTG (FASTA) | ✅       | ❌       | De Bruijn Graph from SPAdes
 
 
 
