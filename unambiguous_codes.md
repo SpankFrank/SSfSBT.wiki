@@ -15,7 +15,6 @@ $$
 * ap(ac) ≙ Appearances of ac in all sequences
 * pb(ac) ≙ Number of possible bases represented by ac
 
-
 ```
 usage: unambiguous_codes [-h] [-t THREADS] in_file out_file
 
