@@ -25,6 +25,7 @@ Each is described in detail on the respective page of this wiki.
 3. [lengths](https://github.com/SimonHegele/SSfSBT/wiki/lengths)
 4. [kallisto2nanosim](https://github.com/SimonHegele/SSfSBT/wiki/kallisto2nanosim)
 5. [busco_merge](https://github.com/SimonHegele/SSfSBT/wiki/busco_merge)
+6. [unambiguous_codes](https://github.com/SimonHegele/SSfSBT/wiki/unambiguous_codes)
  
 ## 3 File services
 
