@@ -8,12 +8,14 @@ The total number of replacements as well as the number of replacements per ambig
 Additionally, a "uncertainty" is reported which is calculated as:<br>
 
 $$
-u = \frac{\Sigma_{ac} ap(ac)*(1-\frac{1}{pb(ac)})}{total~bases}
+u = \frac{\Sigma_{ac} (ap(ac)*(1-\frac{1}{pb(ac)}))}{total~bases}
 $$
 
 * ac ≙ Ambiguous code
 * ap(ac) ≙ Appearances of ac in all sequences
 * pb(ac) ≙ Number of possible bases represented by ac
+
+Assuming all non-ambiguous bases are correct, this is equivalent to the expected error rate.
 
 ```
 usage: unambiguous_codes [-h] [-t THREADS] in_file out_file
