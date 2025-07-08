@@ -3,7 +3,7 @@ Replacing ambiguous codes in FASTA/FASTQ-files.
 The genomic nucleotides are adenine, cytosine, guanine and thymine, denoted as A, C, G and T.
 When the identity of a nucleotide is uncertain, other characters can be used to denote them (see [IUPAC Codes](https://www.bioinformatics.org/sms/iupac.html). However, many bioinformatics tools do not accept FASTA/FASTQ-files using these codes.
 
-Ambiguous codes are replaced with a randomly selected base from A, C, G, T. Within a sequence identical ambiguity codes are replaced with the same base code<br>
+Ambiguous codes are replaced with a randomly selected base from A, C, G, T. Within a sequence, identical ambiguity codes are replaced with the same base code<br>
 The total number of replacements as well as the number of replacements per ambiguous code are reported.<br>
 Additionally, a "uncertainty" is reported which is calculated as:<br>
 
