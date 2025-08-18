@@ -16,6 +16,7 @@ RNA-Bloom also follows the DBG approach, however there are two important differe
 1. DBG construction uses k-mers from long reads and if provided additionally from short reads
 2. Alignment of long reads to the DBG is expression-level-aware
 3. It trims uncorrected ends
+
 RNA-Bloom is generally able to correct a larger fractions of the long reads as it depends less on short read coverage and is less likely to alter the transcript isoform of the long read. At the same time, its error rate is slightly increased due to the use of longread k-mers. Long reads with sufficient short-read coverage can be further polished by LoRDEC. Reads that are not corrected by LoRDEC are still of decent quality, so we do not necessarily want to remove them.
 
 ```
