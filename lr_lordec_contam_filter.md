@@ -5,7 +5,7 @@ The first hybrid long read correction tool that made use of the de Bruijn graph 
 Isn't LoRDEC outdated?<br>
 The answer is yes. But it also is no.
 Some of the newer tools show higher performance and accuracy for genomic long reads.
-However, it can be used to correct transcriptomic long reads, either on its own, or to further polish [RNA-Bloom](https://github.com/bcgsc/RNA-Bloom) corrected long reads?
+However, it can be used to correct transcriptomic long reads, either on its own, or to further polish [RNA-Bloom](https://github.com/bcgsc/RNA-Bloom) corrected long reads.
 
 How can we use LoRDEC to filter contamination?<br>
 LoRDEC corrected reads have their corrected bases denoted with upper case characters while uncorrected bases are denoted with lower case characters.
