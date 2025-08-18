@@ -20,7 +20,7 @@ RNA-Bloom also follows the DBG approach, however there are two important differe
 RNA-Bloom is generally able to correct a larger fractions of the long reads as it depends less on short read coverage and is less likely to alter the transcript isoform of the long read. At the same time, its error rate is slightly increased due to the use of longread k-mers. Long reads with sufficient short-read coverage can be further polished by LoRDEC. Reads that are not corrected by LoRDEC are still of decent quality, so we do not necessarily want to remove them.
 
 ```
-usage: lr_lordec_contam_filter [-h] [-m M] [-v V] longreads
+usage: lr_lordec_contam_filter [-h] [-m] [-v] longreads
 
 A simple script facilitating the filtering contaminations from long reads corrected with
 LoRDEC using Kraken2-filtered short reads. (It removes long reads that were not corrected
