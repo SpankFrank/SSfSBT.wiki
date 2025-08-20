@@ -11,7 +11,7 @@ However, it can be used to correct transcriptomic long reads, either on its own,
 LoRDEC corrected reads have their corrected bases denoted with upper case characters while uncorrected bases are denoted with lower case characters.
 Using filtered short reads, e.g. by [Kraken2](https://github.com/DerrickWood/kraken2), we can remove potential contamination in the long reads by removing those that are uncorrected, i.e. that do not have short read equivalents.
 
-Why this script instead of just using lordec-trim?<br>
+### Why this script instead of just using lordec-trim?<br>
 RNA-Bloom also follows the DBG approach, however there are two important differences
 1. DBG construction uses k-mers from long reads and if provided additionally from short reads
 2. Alignment of long reads to the DBG is expression-level-aware
