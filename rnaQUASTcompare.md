@@ -4,6 +4,8 @@ rnaQUAST (https://github.com/ablab/rnaquast) is a great tool for the evaluation 
 
 This tool merges multiple rnaQUAST short reports into a single dataframe which is outputted in TSV, CSV and TEX and compiled into an easy to interpret plot.
 
+rnaQUASTcompare converts mismatches per transcript to mismatches per (aligned) kilo base to not favour assemblies with shorter transcripts.
+
 ```
 usage: rnaQUASTcompare [-h] [-n  [...]] [-c  [...]] [-t] [-o] report_dirs [report_dirs ...]
 
